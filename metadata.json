@@ -1,0 +1,6 @@
+{
+  "name": "E&I Team",
+  "description": "Portal operasional tim Electrical & Instrumentation (E&I) untuk manajemen work order, registrasi aset & kalibrasi instrumen, logbook shift harian, dan direktori teknisi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
